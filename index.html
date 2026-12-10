@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <script>
+      try {
+        var stored = localStorage.getItem('color-scheme');
+        var scheme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        if (meta) meta.setAttribute('content', scheme);
+        document.documentElement.dataset.theme = scheme;
+      } catch (e) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    </script>
+    <title>Niko Jermizashvili — Full-Stack Software Engineer | JERMIZA.</title>
+    <meta
+      name="description"
+      content="Niko Jermizashvili (JERMIZA.) — Full-Stack Software Engineer based in Tbilisi, Georgia with 5+ years of experience building scalable web applications, backend systems, mobile products, and AI-powered solutions."
+    />
+    <meta name="author" content="Niko Jermizashvili" />
+    <link rel="canonical" href="https://jermiza.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jermiza.github.io/" />
+    <meta property="og:title" content="Niko Jermizashvili — Full-Stack Software Engineer" />
+    <meta
+      property="og:description"
+      content="Full-Stack Software Engineer with 5+ years of experience building scalable web applications, backend systems, mobile products, and AI-powered solutions."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Niko Jermizashvili — Full-Stack Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Full-Stack Software Engineer based in Tbilisi, Georgia building web applications, backend systems, mobile products, and AI-powered solutions."
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

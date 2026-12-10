@@ -1,0 +1,94 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 5024 >>
+stream
+BT /F2 18 Tf 0.05 g 48 748 Td (NIKO JERMIZASHVILI) Tj ET
+BT /F2 10 Tf 0.25 g 48 732 Td (Full-Stack Software Engineer | AI-Powered Applications) Tj ET
+BT /F1 9 Tf 0.35 g 48 719 Td (Tbilisi, Georgia  |  jermiza.github.io  |  njermizashvili@gmail.com) Tj ET
+BT /F2 9 Tf 0.25 g 48 699 Td (SUMMARY) Tj ET
+0.82 G 0.6 w 48 694 m 564 694 l S
+BT /F1 9 Tf 0.18 g 48 680 Td (Full-Stack Software Engineer based in Tbilisi, Georgia with 5+ years of experience developing) Tj ET
+BT /F1 9 Tf 0.18 g 48 667 Td (and maintaining scalable web applications, REST APIs, relational databases, mobile products, and) Tj ET
+BT /F1 9 Tf 0.18 g 48 654 Td (AI-powered solutions.) Tj ET
+BT /F2 9 Tf 0.25 g 48 631 Td (EXPERIENCE) Tj ET
+0.82 G 0.6 w 48 626 m 564 626 l S
+BT /F2 10 Tf 0.08 g 48 612 Td (ASB Georgia  -  Full-Stack Software Developer) Tj ET
+BT /F1 9 Tf 0.35 g 505 612 Td (2022 - 2025) Tj ET
+BT /F1 9 Tf 0.18 g 48 599 Td (Developed internal and public-facing software solutions supporting organizational operations and) Tj ET
+BT /F1 9 Tf 0.18 g 48 586 Td (humanitarian programs.) Tj ET
+BT /F1 9 Tf 0.18 g 54 573 Td (- Developed full-stack web applications, REST APIs, and relational database filtering) Tj ET
+BT /F1 9 Tf 0.18 g 54 561 Td (  systems.) Tj ET
+BT /F1 9 Tf 0.18 g 54 549 Td (- Built HopeHub beneficiary management workflows \(families, individuals, applications,) Tj ET
+BT /F1 9 Tf 0.18 g 54 537 Td (  payments, programs, visits, reporting\).) Tj ET
+BT /F1 9 Tf 0.18 g 54 525 Td (- Maintained public-facing CMS websites \(asb.ge\) and interactive educational web apps) Tj ET
+BT /F1 9 Tf 0.18 g 54 513 Td (  \(pacman.asb.ge\).) Tj ET
+BT /F1 9 Tf 0.18 g 54 501 Td (- Technologies: PHP, Laravel, Vue.js, JavaScript, MySQL, REST APIs, Git, Linux.) Tj ET
+BT /F2 10 Tf 0.08 g 48 485 Td (Freelance & Independent Software Development  -  Full-Stack Software Engineer) Tj ET
+BT /F1 9 Tf 0.18 g 54 472 Td (- Built custom web applications, booking platforms, and business management systems from) Tj ET
+BT /F1 9 Tf 0.18 g 54 460 Td (  architecture to deployment.) Tj ET
+BT /F1 9 Tf 0.18 g 54 448 Td (- Developed independent SaaS concepts, AI-powered workflow integrations, and mobile) Tj ET
+BT /F1 9 Tf 0.18 g 54 436 Td (  application prototypes.) Tj ET
+BT /F2 9 Tf 0.25 g 48 414 Td (SELECTED PROJECTS) Tj ET
+0.82 G 0.6 w 48 409 m 564 409 l S
+BT /F2 9 Tf 0.10 g 48 395 Td (HopeHub \(ASB Georgia\)) Tj ET
+BT /F1 8 Tf 0.18 g 54 384 Td (Humanitarian information system for beneficiary, application, payment, and field visit) Tj ET
+BT /F1 8 Tf 0.18 g 54 373 Td (management \(Laravel, PHP, Vue.js, MySQL\).) Tj ET
+BT /F2 9 Tf 0.10 g 48 360 Td (AI Recruitment Assistant) Tj ET
+BT /F1 8 Tf 0.18 g 54 349 Td (Independent SaaS under development for PDF CV processing, structured extraction, and vacancy) Tj ET
+BT /F1 8 Tf 0.18 g 54 338 Td (matching \(Laravel 12, PostgreSQL, OpenAI API, Queues\).) Tj ET
+BT /F2 9 Tf 0.10 g 48 325 Td (WinePass) Tj ET
+BT /F1 8 Tf 0.18 g 54 314 Td (Multi-tenant NFC product authentication and scan analytics initiative \(Laravel, React,) Tj ET
+BT /F1 8 Tf 0.18 g 54 303 Td (PostgreSQL, Filament, Sanctum\).) Tj ET
+BT /F2 9 Tf 0.10 g 48 290 Td (Ski Boom Gudauri \(gudauriboom.com\)) Tj ET
+BT /F1 8 Tf 0.18 g 54 279 Td (Equipment rental catalog, booking interface, and multilingual CMS \(Laravel, Next.js, Filament,) Tj ET
+BT /F1 8 Tf 0.18 g 54 268 Td (MySQL, Nginx\).) Tj ET
+BT /F2 9 Tf 0.10 g 48 255 Td (SUPRA POS) Tj ET
+BT /F1 8 Tf 0.18 g 54 244 Td (Restaurant point-of-sale and operational workflow system \(Laravel, PHP, REST APIs\).) Tj ET
+BT /F2 9 Tf 0.10 g 48 231 Td (MacInspect & Lost.ge) Tj ET
+BT /F1 8 Tf 0.18 g 54 220 Td (macOS hardware diagnostic app \(Swift, SwiftUI\) and semantic lost-and-found concept \(Laravel,) Tj ET
+BT /F1 8 Tf 0.18 g 54 209 Td (PostgreSQL, pgvector, PostGIS\).) Tj ET
+BT /F2 9 Tf 0.10 g 48 196 Td (Mobile Prototypes) Tj ET
+BT /F1 8 Tf 0.18 g 54 185 Td (Independent Flutter/Dart/Firebase initiatives: Gamykole, Evacuator, Gudauri Instructors,) Tj ET
+BT /F1 8 Tf 0.18 g 54 174 Td (AutoRush.) Tj ET
+BT /F2 9 Tf 0.25 g 48 151 Td (TECHNICAL EXPERTISE) Tj ET
+0.82 G 0.6 w 48 146 m 564 146 l S
+BT /F1 8 Tf 0.18 g 48 132 Td (Backend: PHP, Laravel, Symfony, REST APIs, Auth/Sanctum, Queues, MVC Architecture) Tj ET
+BT /F1 8 Tf 0.18 g 48 120 Td (Frontend: JavaScript, TypeScript, Vue.js, Nuxt.js, React, Next.js, HTML5, CSS3, Tailwind CSS) Tj ET
+BT /F1 8 Tf 0.18 g 48 108 Td (Databases: MySQL, PostgreSQL, SQL, Database Design, JSONB, pgvector, PostGIS) Tj ET
+BT /F1 8 Tf 0.18 g 48 96 Td (Mobile & Native: Flutter, Dart, Firebase, Riverpod, Swift, SwiftUI) Tj ET
+BT /F1 8 Tf 0.18 g 48 84 Td (AI & Infrastructure: OpenAI API, Structured Outputs, Semantic Search, Git, Docker, Linux, Nginx,) Tj ET
+BT /F1 8 Tf 0.18 g 48 72 Td (DigitalOcean, Vercel, GitHub Actions) Tj ET
+BT /F2 9 Tf 0.25 g 48 50 Td (LANGUAGES) Tj ET
+0.82 G 0.6 w 48 45 m 564 45 l S
+BT /F1 9 Tf 0.18 g 48 31 Td (Georgian \(Native\)  |  English \(B2, Upper Intermediate\)  |  Russian \(Basic conversational understanding\)) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000005336 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5472
+%%EOF
