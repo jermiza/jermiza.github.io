@@ -34,4 +34,4 @@ npm run build
   - `src/data/navigation.ts` — navigation anchors
 - **Portrait photo**: Place your portrait at `public/images/profile.webp`. If missing, an editorial monogram placeholder (`NJ.`) is displayed automatically.
 - **CV download**: Replace `public/Niko-Jermizashvili-CV.pdf` at any time to update the downloadable resume.
-- **GitHub Pages deployment**: `.github/workflows/deploy.yml` builds and deploys `dist/` automatically to `https://jermiza.github.io` on pushes to `main`.
+- **GitHub Pages deployment**: Deployed from the `gh-pages` branch to `https://jermiza.github.io`. Run `npm run deploy` after making edits to rebuild `dist/` and publish the updated site.

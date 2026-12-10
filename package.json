@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "deploy": "npm run build && rm -rf /tmp/gh-pages-deploy && git worktree add --force -B gh-pages /tmp/gh-pages-deploy origin/gh-pages && find /tmp/gh-pages-deploy -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} + && cp -R dist/. /tmp/gh-pages-deploy/ && git -C /tmp/gh-pages-deploy add -A && git -C /tmp/gh-pages-deploy commit -m \"Deploy portfolio update\" && git push origin gh-pages && git worktree remove /tmp/gh-pages-deploy"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.1",
