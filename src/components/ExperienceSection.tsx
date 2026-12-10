@@ -93,9 +93,10 @@ export function ExperienceSection() {
               })}
             </div>
           </div>
+        </Reveal>
 
-          <div
-            className="relative space-y-8 border-l pl-6 sm:pl-10"
+        <div
+          className="relative space-y-8 border-l pl-6 sm:pl-10"
             style={{ borderColor: 'var(--border-subtle)' }}
           >
             {visibleExperience.map((item) => {
@@ -246,7 +247,6 @@ export function ExperienceSection() {
               );
             })}
           </div>
-        </Reveal>
       </div>
     </section>
   );

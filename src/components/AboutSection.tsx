@@ -24,8 +24,9 @@ export function AboutSection() {
             {profile.about.title}
           </h2>
         </div>
+      </Reveal>
 
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-14">
+      <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-14">
           <div className="space-y-5 lg:col-span-7">
             {profile.about.paragraphs.map((paragraph) => (
               <p
@@ -156,7 +157,6 @@ export function AboutSection() {
             </div>
           </div>
         </div>
-      </Reveal>
     </section>
   );
 }

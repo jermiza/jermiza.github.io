@@ -92,8 +92,9 @@ export function StackSection() {
               })}
             </div>
           </div>
+        </Reveal>
 
-          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {skillCategories.map((category, idx) => {
               const spanFullRow =
                 idx === skillCategories.length - 1 && skillCategories.length % 3 === 1;
@@ -153,7 +154,6 @@ export function StackSection() {
               );
             })}
           </div>
-        </Reveal>
       </div>
     </section>
   );

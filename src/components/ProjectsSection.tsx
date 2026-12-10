@@ -246,9 +246,10 @@ export function ProjectsSection() {
               </p>
             </div>
           </div>
+        </Reveal>
 
-          <div
-            className="mt-8 flex flex-wrap items-center gap-2"
+        <div
+          className="mt-8 flex flex-wrap items-center gap-2"
             role="group"
             aria-label="Filter projects by category"
           >
@@ -309,7 +310,6 @@ export function ProjectsSection() {
               ))}
             </div>
           )}
-        </Reveal>
       </div>
 
       <ProjectDialog
