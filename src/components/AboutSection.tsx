@@ -1,4 +1,4 @@
-import { Check } from 'lucide-react';
+import { Check, GraduationCap } from 'lucide-react';
 import { profile } from '../data/profile';
 import { Reveal } from './Reveal';
 
@@ -38,7 +38,60 @@ export function AboutSection() {
             ))}
 
             <div
-              className="mt-8 grid grid-cols-1 gap-4 rounded-lg border p-5 sm:grid-cols-3"
+              className="mt-8 rounded-lg border p-5"
+              style={{
+                borderColor: 'var(--border-subtle)',
+                backgroundColor: 'var(--bg-card)',
+              }}
+            >
+              <div className="flex flex-wrap items-start justify-between gap-3">
+                <div className="flex items-start gap-3">
+                  <span
+                    className="mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md border"
+                    style={{
+                      borderColor: 'var(--accent-border)',
+                      backgroundColor: 'var(--accent-soft)',
+                      color: 'var(--accent)',
+                    }}
+                  >
+                    <GraduationCap className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p
+                      className="font-mono text-[11px] uppercase tracking-[0.12em]"
+                      style={{ color: 'var(--text-muted)' }}
+                    >
+                      Education
+                    </p>
+                    <h3
+                      className="mt-1 text-sm font-semibold"
+                      style={{ color: 'var(--text-primary)' }}
+                    >
+                      {profile.about.education.institution}
+                    </h3>
+                    <p
+                      className="mt-0.5 text-sm"
+                      style={{ color: 'var(--text-secondary)' }}
+                    >
+                      {profile.about.education.degree} · {profile.about.education.location}
+                    </p>
+                  </div>
+                </div>
+                <span
+                  className="rounded border px-2.5 py-1 font-mono text-xs"
+                  style={{
+                    borderColor: 'var(--border-subtle)',
+                    backgroundColor: 'var(--bg-secondary)',
+                    color: 'var(--text-secondary)',
+                  }}
+                >
+                  {profile.about.education.period}
+                </span>
+              </div>
+            </div>
+
+            <dl
+              className="grid grid-cols-1 gap-4 rounded-lg border p-5 sm:grid-cols-3"
               style={{
                 borderColor: 'var(--border-subtle)',
                 backgroundColor: 'var(--bg-card)',
@@ -60,7 +113,7 @@ export function AboutSection() {
                   </dd>
                 </div>
               ))}
-            </div>
+            </dl>
           </div>
 
           <div className="lg:col-span-5">

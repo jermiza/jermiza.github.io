@@ -94,15 +94,20 @@ export function StackSection() {
           </div>
 
           <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {skillCategories.map((category) => (
-              <div
-                key={category.id}
-                className="flex flex-col justify-between rounded-lg border p-6"
-                style={{
-                  borderColor: 'var(--border-subtle)',
-                  backgroundColor: 'var(--bg-card)',
-                }}
-              >
+            {skillCategories.map((category, idx) => {
+              const spanFullRow =
+                idx === skillCategories.length - 1 && skillCategories.length % 3 === 1;
+              return (
+                <div
+                  key={category.id}
+                  className={`flex flex-col justify-between rounded-lg border p-6 ${
+                    spanFullRow ? 'md:col-span-2 lg:col-span-3' : ''
+                  }`}
+                  style={{
+                    borderColor: 'var(--border-subtle)',
+                    backgroundColor: 'var(--bg-card)',
+                  }}
+                >
                 <div>
                   <h3
                     className="text-base font-semibold tracking-tight"
@@ -145,7 +150,8 @@ export function StackSection() {
                   </ul>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </Reveal>
       </div>
