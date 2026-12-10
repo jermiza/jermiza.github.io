@@ -2,6 +2,7 @@ import { MotionConfig } from 'motion/react';
 import { AboutSection } from './components/AboutSection';
 import { ContactSection } from './components/ContactSection';
 import { ExperienceSection } from './components/ExperienceSection';
+import { FloatingContact } from './components/FloatingContact';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
 import { Navbar } from './components/Navbar';
@@ -44,6 +45,7 @@ export function App() {
         </main>
 
         <Footer />
+        <FloatingContact />
       </div>
     </MotionConfig>
   );

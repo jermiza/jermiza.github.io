@@ -108,6 +108,11 @@ export const profile = {
     ] satisfies LanguageProficiency[],
   },
   email: 'njermizashvili@gmail.com',
+  messaging: {
+    whatsappUrl: 'https://wa.me/995501003489',
+    whatsappMessage: 'Hi Niko! I came across your portfolio and would like to get in touch.',
+    telegramUrl: 'https://t.me/Jermiza',
+  },
   socialLinks: [
     {
       id: 'github',
